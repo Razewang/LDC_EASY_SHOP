@@ -1,0 +1,5 @@
+/config/config.php
+/data/
+/logs/
+*.log
+.DS_Store
